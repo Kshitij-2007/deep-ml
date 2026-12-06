@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:01:19.212Z",
+  "generated_at": "2026-12-06T11:06:22.769Z",
   "items": {
     "intuition:every-user-every-movie": {
       "kind": "intuition",
@@ -133,6 +133,19 @@
       "path": "math/0409-schur-complements-and-the-partitioned-inverse",
       "first_solved_at": "2026-12-06T11:01:16.625Z",
       "last_pushed_at": "2026-12-06T11:01:16.625Z"
+    },
+    "problem:8": {
+      "kind": "problem",
+      "id": "8",
+      "title": "Calculate 2x2 Matrix Inverse",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/8",
+      "path": "problems/0008-calculate-2x2-matrix-inverse",
+      "first_solved_at": "2026-12-06T11:06:20.232Z",
+      "last_pushed_at": "2026-12-06T11:06:20.232Z",
+      "language": "python",
+      "lines": 18
     }
   }
 }
