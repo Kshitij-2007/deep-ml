@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:06:22.769Z",
+  "generated_at": "2026-12-06T11:16:58.421Z",
   "items": {
     "intuition:every-user-every-movie": {
       "kind": "intuition",
@@ -146,6 +146,19 @@
       "last_pushed_at": "2026-12-06T11:06:20.232Z",
       "language": "python",
       "lines": 18
+    },
+    "problem:1775": {
+      "kind": "problem",
+      "id": "1775",
+      "title": "Partitioned Inverse via Schur Complements",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1775",
+      "path": "problems/1775-partitioned-inverse-via-schur-complements",
+      "first_solved_at": "2026-12-06T11:16:55.612Z",
+      "last_pushed_at": "2026-12-06T11:16:55.612Z",
+      "language": "python",
+      "lines": 57
     }
   }
 }
